@@ -1,6 +1,6 @@
 # Strato DynDNS
 
-[![HACS](https://img.shields.io/badge/HACS-Custom-orange.svg)](https://github.com/hacs/integration)
+[![Marketplace](https://img.shields.io/badge/Marketplace%20%7C%20HACS-Custom-orange.svg)](https://www.hacs.xyz/docs/marketplace/)
 [![Version](https://img.shields.io/github/v/release/LuckyTriple7/ha-strato-dyndns)](https://github.com/LuckyTriple7/ha-strato-dyndns/releases)
 
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/luckytriple7)
@@ -19,7 +19,17 @@ Home Assistant custom integration for Strato DynDNS. Monitors your public IPv4 (
 - Fully configured through the HA UI, no YAML required
 - Supports main domain + up to 10 subdomains per account
 
-## Installation via HACS
+## Installation via the Marketplace
+
+**Home Assistant 2026.11 and newer** — HACS is built in as the **Marketplace**:
+
+1. Open **Settings → Marketplace**
+2. Select **Add from link** (top right)
+3. Enter `LuckyTriple7/ha-strato-dyndns` under **GitHub link** → **Add**
+4. On the repository page select **Install** and confirm
+5. Restart Home Assistant if the Marketplace asks for it
+
+**Home Assistant 2026.10 and older** — via HACS:
 
 1. Open HACS → **Integrations** → Menu (⋮) → **Custom repositories**
 2. Enter URL: `https://github.com/LuckyTriple7/ha-strato-dyndns`
@@ -103,7 +113,17 @@ Home Assistant Custom Integration für Strato DynDNS. Überwacht die öffentlich
 - Konfiguration komplett über die HA-Oberfläche, kein YAML nötig
 - Unterstützung für Haupt-Domain + bis zu 10 Subdomains pro Account
 
-### Installation via HACS
+### Installation über den Marketplace
+
+**Home Assistant 2026.11 und neuer** – HACS ist dort als **Marketplace** eingebaut:
+
+1. **Einstellungen → Marketplace** öffnen
+2. Oben rechts **Add from link** wählen
+3. Unter **GitHub link** `LuckyTriple7/ha-strato-dyndns` eintragen → **Add**
+4. Auf der Repository-Seite **Install** wählen und bestätigen
+5. Home Assistant neu starten, falls der Marketplace danach fragt
+
+**Home Assistant 2026.10 und älter** – über HACS:
 
 1. HACS öffnen → **Integrationen** → Menü (⋮) → **Benutzerdefinierte Repositories**
 2. URL eingeben: `https://github.com/LuckyTriple7/ha-strato-dyndns`
