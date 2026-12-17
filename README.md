@@ -1,6 +1,6 @@
 # Strato DynDNS
 
-[![Marketplace](https://img.shields.io/badge/Marketplace%20%7C%20HACS-Custom-orange.svg)](https://www.hacs.xyz/docs/marketplace/)
+[![Home Assistant Marketplace](https://img.shields.io/badge/Home%20Assistant-Marketplace-41BDF5.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=LuckyTriple7&repository=ha-strato-dyndns&category=integration)
 [![Version](https://img.shields.io/github/v/release/LuckyTriple7/ha-strato-dyndns)](https://github.com/LuckyTriple7/ha-strato-dyndns/releases)
 
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/luckytriple7)
@@ -19,23 +19,17 @@ Home Assistant custom integration for Strato DynDNS. Monitors your public IPv4 (
 - Fully configured through the HA UI, no YAML required
 - Supports main domain + up to 10 subdomains per account
 
+<!-- ha-marketplace:exclude-start -->
 ## Installation via the Marketplace
 
-**Home Assistant 2026.11 and newer** — HACS is built in as the **Marketplace**:
+Requires Home Assistant 2026.11 or newer.
 
-1. Open **Settings → Marketplace**
-2. Select **Add from link** (top right)
-3. Enter `LuckyTriple7/ha-strato-dyndns` under **GitHub link** → **Add**
-4. On the repository page select **Install** and confirm
-5. Restart Home Assistant if the Marketplace asks for it
+[![Open your Home Assistant instance and show this repository in the Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=LuckyTriple7&repository=ha-strato-dyndns&category=integration)
 
-**Home Assistant 2026.10 and older** — via HACS:
-
-1. Open HACS → **Integrations** → Menu (⋮) → **Custom repositories**
-2. Enter URL: `https://github.com/LuckyTriple7/ha-strato-dyndns`
-3. Category: **Integration** → **Add**
-4. Search for **Strato DynDNS** → **Download**
-5. Restart Home Assistant
+1. Select the button above — or open **Settings → Marketplace** and search for **Strato DynDNS**
+2. Select **Install** and confirm
+3. Restart Home Assistant if the Marketplace asks for it
+<!-- ha-marketplace:exclude-end -->
 
 ## Configuration
 
@@ -113,23 +107,17 @@ Home Assistant Custom Integration für Strato DynDNS. Überwacht die öffentlich
 - Konfiguration komplett über die HA-Oberfläche, kein YAML nötig
 - Unterstützung für Haupt-Domain + bis zu 10 Subdomains pro Account
 
+<!-- ha-marketplace:exclude-start -->
 ### Installation über den Marketplace
 
-**Home Assistant 2026.11 und neuer** – HACS ist dort als **Marketplace** eingebaut:
+Voraussetzung: Home Assistant 2026.11 oder neuer.
 
-1. **Einstellungen → Marketplace** öffnen
-2. Oben rechts **Add from link** wählen
-3. Unter **GitHub link** `LuckyTriple7/ha-strato-dyndns` eintragen → **Add**
-4. Auf der Repository-Seite **Install** wählen und bestätigen
-5. Home Assistant neu starten, falls der Marketplace danach fragt
+[![Home Assistant öffnen und dieses Repository im Marketplace anzeigen.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=LuckyTriple7&repository=ha-strato-dyndns&category=integration)
 
-**Home Assistant 2026.10 und älter** – über HACS:
-
-1. HACS öffnen → **Integrationen** → Menü (⋮) → **Benutzerdefinierte Repositories**
-2. URL eingeben: `https://github.com/LuckyTriple7/ha-strato-dyndns`
-3. Kategorie: **Integration** → **Hinzufügen**
-4. Integration suchen: **Strato DynDNS** → **Herunterladen**
-5. Home Assistant neu starten
+1. Den Button oben anklicken – oder **Einstellungen → Marketplace** öffnen und nach **Strato DynDNS** suchen
+2. **Install** wählen und bestätigen
+3. Home Assistant neu starten, falls der Marketplace danach fragt
+<!-- ha-marketplace:exclude-end -->
 
 ### Konfiguration
 
